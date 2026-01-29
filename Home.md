@@ -23,7 +23,7 @@ Navega por las secciones para entender el proyecto desde el “qué y por qué�
 
 ### I. Concepción y Alcance
 Define el propósito del sistema y sus límites.
-- [[Driagrama de Contexto]]
+- [[Diagrama de Contexto]]
 - [[Objetivo general y específicos]]
 - [[Alcance y limitaciones]]
 - [[Actores y roles]]
