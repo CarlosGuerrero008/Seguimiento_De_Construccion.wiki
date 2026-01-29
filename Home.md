@@ -25,7 +25,7 @@ Navega por las secciones para entender el proyecto desde el “qué y por qué�
 Define el propósito del sistema y sus límites.
 - [[Diagrama de Contexto]]
 - [[Objetivo general y específicos]]
-- [[[Historias de Usuario (Issues)](https://github.com/CarlosGuerrero008/Seguimiento_De_Construccion/issues?q=is%3Aissue%20state%3Aclosed)]]
+- [[Historias de Usuario (Issues)(https://github.com/CarlosGuerrero008/Seguimiento_De_Construccion/issues?q=is%3Aissue%20state%3Aclosed)]]
 - [[Actores y roles]]
 
 ### II. Requerimientos
