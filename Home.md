@@ -43,7 +43,6 @@ Cómo está construido el sistema y cómo se comunican sus partes.
 
 ---
 
-## 🔗 Enlaces rápidos
-- Repositorio: (pegar link)
-- Tablero / issues: (pegar link)
-- Documento final / anexos: (si aplica)
+## 👨‍💻 Autor
+- **Marlon Fernando Ruiz Palacios**
+- Estudiante de Ingeniería de Software
