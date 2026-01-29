@@ -41,34 +41,6 @@ Cómo está construido el sistema y cómo se comunican sus partes.
 - [[Modelo de datos / BD]]
 - [[Diagramas UML (clases, secuencia, actividades)]]
 
-### IV. Implementación
-Guías técnicas para correr el proyecto y entender su estructura.
-- [[Estructura del proyecto]]
-- [[Instalación y ejecución (Getting Started)]]
-- [[Configuración de Firebase / variables (sin secretos)]]
-- [[Convenciones (nombres, commits, ramas)]]
-
-### V. Pruebas y Validación
-Evidencia de calidad y verificación de requerimientos.
-- [[Plan de pruebas]]
-- [[Casos de prueba y resultados]]
-- [[Pruebas de rendimiento/carga (si aplica)]]
-
-### VI. Despliegue y Operación
-Cómo se publica y mantiene.
-- [[Build/Release (APK/AAB)]]
-- [[Estrategia de despliegue]]
-- [[Mantenimiento y respaldos]]
-
-### VII. Manuales
-Documentación para el uso del sistema.
-- [[Manual de usuario]]
-- [[Manual técnico]]
-
-### VIII. Trazabilidad
-Conexión entre requerimientos, módulos, diagramas y pruebas.
-- [[Matriz de trazabilidad RF/RNF → Módulos → Pruebas]]
-
 ---
 
 ## 🔗 Enlaces rápidos
