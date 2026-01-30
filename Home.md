@@ -10,11 +10,6 @@ El sistema es una **aplicación móvil** enfocada en:
 - Visualización en **dashboard** y generación de reportes
 - Gestión de **usuarios y roles**
 
-**Stack / Tecnologías (ajusta a lo suyo):**
-- Frontend: Flutter
-- Backend/Servicios: Firebase (Auth, Firestore/Storage) / API (si aplica)
-- BD: NoSQL (Firestore) / otra (si aplica)
-
 ---
 
 ## 📑 Índice de Documentación
@@ -37,8 +32,6 @@ Cómo está construido el sistema y cómo se comunican sus partes.
 - [[Arquitectura general]]
 - [[Diagrama de Contexto]]
 - [[Diagrama de Despliegue]]
-- [[Modelo de datos / BD]]
-- [[Diagramas UML (clases, secuencia, actividades)]]
 
 ---
 
