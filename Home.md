@@ -30,7 +30,7 @@ Especificación funcional y no funcional del sistema.
 ### III. Arquitectura y Diseño
 Cómo está construido el sistema y cómo se comunican sus partes.
 - [[Arquitectura general]]
-- [[Diagrama de Contexto]]
+- [[Diagrama de Clases]]
 - [[Diagrama de Despliegue]]
 
 ---
