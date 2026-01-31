@@ -26,6 +26,7 @@ Define el propósito del sistema y sus límites.
 Especificación funcional y no funcional del sistema.
 - [[Requerimientos Funcionales]]
 - [[Requerimientos No Funcionales]]
+- [[Escenarios de Calidad]]
 
 ### III. Arquitectura y Diseño
 Cómo está construido el sistema y cómo se comunican sus partes.
