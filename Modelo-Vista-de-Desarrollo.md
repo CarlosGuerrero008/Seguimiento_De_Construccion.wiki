@@ -1,2 +1,2 @@
-![User Story Maping](https://github.com/user-attachments/assets/021f3c3e-c2b3-4a32-bf05-ea749293ccca)
+![User Story Maping](https://github.com/user-attachments/assets/658061c8-76d2-4213-abe4-f6358c58addc)
 
