@@ -52,7 +52,7 @@ A continuación se presentan los escenarios de calidad del Sistema de Seguimient
       <td>El reporte debe generarse y estar disponible para descarga/visualización en < 3 segundos (para un proyecto con 10 secciones y registros del último mes).</td></tr>
 </table>
 
-<h3>4 Escenario de Escalabilidad (RNF03) — 100 proyectos (RF01)</h3>
+<h3>4 Escenario de Escalabilidad (RNF03)</h3>
 <table>
   <tr><th>Campo</th><th>Detalle</th></tr>
   <tr><td><b>Identificador</b></td><td><b>EC-004</b></td></tr>
@@ -66,7 +66,7 @@ A continuación se presentan los escenarios de calidad del Sistema de Seguimient
       <td>El listado filtrado debe mostrarse en ≤ 3 segundos sin bloqueos de la app y sin caídas.</td></tr>
 </table>
 
-<h3>5 Escenario de Seguridad (RNF04) — Acceso restringido por roles (RF05)</h3>
+<h3>5 Escenario de Seguridad (RNF04)</h3>
 <table>
   <tr><th>Campo</th><th>Detalle</th></tr>
   <tr><td><b>Identificador</b></td><td><b>EC-005</b></td></tr>
