@@ -1,14 +1,14 @@
 # 🏗️ Bienvenido a la Wiki del Sistema de Seguimiento de Construcción
 
 Esta wiki centraliza la documentación de análisis, diseño, arquitectura e implementación del **Sistema de Seguimiento de Obras Civiles**.
-Su propósito es servir como guía integral para **desarrolladores, evaluadores y stakeholders**, desde la concepción del proyecto hasta el despliegue.
+Su propósito es servir como guía integral para desarrolladores, evaluadores y stakeholders, desde la concepción del proyecto hasta el despliegue.
 
-El sistema es una **aplicación móvil** enfocada en:
-- Registro de **avance porcentual** por proyecto/sección
-- Carga de **evidencia fotográfica**
-- Seguimiento y control de **materiales**
-- Visualización en **dashboard** y generación de reportes
-- Gestión de **usuarios y roles**
+El sistema es una aplicación móvil enfocada en:
+- Registro de avance porcentual por proyecto/sección
+- Carga de evidencia fotográfica
+- Seguimiento y control de materiales
+- Visualización en dashboard y generación de reportes
+- Gestión de usuarios y roles
 
 ---
 
