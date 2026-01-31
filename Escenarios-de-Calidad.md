@@ -79,7 +79,8 @@ Métrica de Calidad | El flujo debe completarse sin errores en ≤ 6 acciones pr
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><h3 data-start="3994" data-end="4057">6 Escenario de Disponibilidad (Conectividad Intermitente)</h3>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 Campo | Detalle
 -- | --
 Identificador | EC-006
@@ -88,6 +89,6 @@ Requerimiento Asociado | RNF-006: Tolerancia a fallos de red
 Escenario (Estímulo) | Un usuario CONTRATISTA intenta guardar un registro de avance cuando la conexión se pierde durante el proceso (conectividad intermitente).
 Métrica de Calidad | La app no debe cerrarse ni perder los datos ingresados. Debe mostrar un aviso de falla y permitir reintentar el guardado cuando regrese la conexión.
 
-</body></html><!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
