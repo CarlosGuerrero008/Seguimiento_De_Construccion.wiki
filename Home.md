@@ -31,7 +31,7 @@ Especificación funcional y no funcional del sistema.
 Cómo está construido el sistema y cómo se comunican sus partes.
 - [[Diagrama de Componentes]]
 - [[Diagrama de Clases]]
-- [[Diagrama de Despliegue]]
+- [[Modelo Vista de Desarrollo]]
 
 ---
 
